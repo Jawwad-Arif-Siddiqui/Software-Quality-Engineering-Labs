@@ -4,18 +4,30 @@
 
 | Field | Details |
 |---|---|
-| **Student Name** | Jawwad Arif Siddiqui |
-| **Registration Number** | BSE-24F-617 |
-| **Semester** | 5th Semester |
-| **Section** | SE5B |
-| **Course Name** | Software Quality Engineering |
-| **Lab Instructor** | Hassan Raza |
+| Student Name | Jawwad Arif Siddiqui |
+| Registration Number | BSE-24F-617 |
+| Semester | 5th Semester |
+| Section | SE5B |
+| Course | Software Quality Engineering |
+| Lab Instructor | Hassan Raza |
 
 ## About This Repository
 
-This repository contains my Software Quality Engineering lab work completed during the semester.
+This repository contains my Software Quality Engineering laboratory work completed during the semester.
 
-All laboratory tasks, source code, scripts, test cases, execution screenshots, output files, and results are organized into separate lab and task folders for easy access and evaluation.
+It includes source code, scripts, test cases, documentation, execution screenshots, output files, and results organized into separate lab and task folders.
+
+## Completed Labs
+
+| Lab | Folder |
+|---|---|
+| Lab 01 | [Lab-01](Lab-01/) |
+| Lab 02 | [Lab-02](Lab-02/) |
+| Lab 03 | [Lab-03](Lab-03/) |
+| Lab 04 | [Lab-04](Lab-04/) |
+| Lab 05 | [Lab-05](Lab-05/) |
+| Lab 06 | [Lab-06](Lab-06/) |
+| Lab 07 | [Lab-07](Lab-07/) |
 
 ## Repository Structure
 
@@ -23,67 +35,37 @@ All laboratory tasks, source code, scripts, test cases, execution screenshots, o
 Software-Quality-Engineering-Labs/
 │
 ├── README.md
-│
 ├── Lab-01/
-│   ├── Tasks/
-│   └── Output/
-│       ├── screenshots/
-│       └── results/
-│
 ├── Lab-02/
-│   ├── Tasks/
-│   └── Output/
-│       ├── screenshots/
-│       └── results/
-│
 ├── Lab-03/
-│   ├── Tasks/
-│   └── Output/
-│       ├── screenshots/
-│       └── results/
-│
 ├── Lab-04/
-│   └── Tasks/
-│   └── Output/
-│
-└── Lab-05/
-    └── Tasks/
-    └── Output/
+├── Lab-05/
+├── Lab-06/
+└── Lab-07/
 ```
 
-## List of Labs
-
-| Lab No. | Lab Folder | Description |
-|---|---|---|
-| 01 | [Lab-01](Lab-01/) | Software Quality Engineering Lab Tasks |
-| 02 | [Lab-02](Lab-02/) | Software Quality Engineering Lab Tasks |
-| 03 | [Lab-03](Lab-03/) | Software Quality Engineering Lab Tasks |
-| 04 | [Lab-04](Lab-04/) | Software Quality Engineering Lab Tasks |
-| 05 | [Lab-05](Lab-05/) | Software Quality Engineering Lab Tasks |
+Each lab folder contains its respective tasks and relevant output files, including screenshots and results where applicable.
 
 ## Repository Contents
 
-Each lab folder contains relevant materials, including:
-
-- Individual task folders
-- Source code and scripts
-- Test cases and documentation
+- Lab task source code
+- Test scripts and test cases
 - Execution screenshots
-- Output files and results
+- Output and result files
+- Documentation
 
 ## Lab Instructor
 
-**Name:** Hassan Raza
+**Hassan Raza**
 
-**GitHub Profile:** [Hassan-Raza0](https://github.com/Hassan-Raza0)
+GitHub: https://github.com/Hassan-Raza0
 
-## Repository Link
+## GitHub Repository
 
-[Software Quality Engineering Labs – GitHub](https://github.com/Jawwad-Arif-Siddiqui/Software-Quality-Engineering-Labs)
+https://github.com/Jawwad-Arif-Siddiqui/Software-Quality-Engineering-Labs
 
 ---
 
 **Course:** Software Quality Engineering  
-**Semester:** 5th Semester – SE5B  
-**Student:** Jawwad Arif Siddiqui
-
+**Student:** Jawwad Arif Siddiqui  
+**Section:** SE5B
